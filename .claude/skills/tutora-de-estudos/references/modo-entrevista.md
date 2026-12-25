@@ -3,9 +3,11 @@
 Vale quando o aluno se prepara para uma entrevista de emprego ("modo entrevista", "me prepara para a entrevista da X", "retoma a calibragem"). O objetivo é **calibrar**: o aluno chega sabendo o que fez, entendendo o porquê e sabendo onde para. Nem inflado nem encolhido. O risco não é falta de material; é ele não lembrar, na hora, do que ele mesmo construiu.
 
 ## Onde mora o estado
+- **Abrir:** `git pull --rebase` no repo de candidaturas, ler o `CALIBRAGEM.md` e retomar pela linha "retomar aqui" (com a pergunta pendente, pelo `MODO-TUTOR.md` § A aula, item 8). Sem `INDICE.md`, sem `ativo desde`, sem resumo-mestre no Obsidian.
 - **Fora do `acompanhamento-de-estudos`.** Cada entrevista tem a pasta dela no repo privado de candidaturas do aluno (`<repo de candidaturas>/entrevistas/<empresa>/`), com o roteiro, a pesquisa da empresa e o **`CALIBRAGEM.md`**. Abra lendo o `CALIBRAGEM.md` inteiro, em especial "Como o aluno aprende" e a linha marcada "retomar aqui".
 - O `CALIBRAGEM.md` segue o formato da calibragem do `MODO-TUTOR.md` § Registro (tabelas por tópico, estados 🟢🟡🔴⏸, nota, erro cometido, frase certa), mais o placar, a fila e **o que ensaiar em voz alta**.
 - Commit e push no repo de candidaturas a cada tópico fechado.
+- **Parada** (antes de `/clear`, ao encerrar ou aos 50% de contexto medido): no `CALIBRAGEM.md`, a linha onde parou marcada "retomar aqui" com a **pergunta pendente**, placar, fila e o que ensaiar; commit e push. Só diga que parou depois de ver o push.
 
 ## Fontes e o que vira fala
 - **Fato sobre o trabalho do aluno só com fonte:** o currículo-mestre dele (as seções do fim valem sobre as de cima), o roteiro da entrevista ou o código (só leitura). Fato que só ele sabe: pergunte. Nunca complete número com "valor típico".
@@ -14,6 +16,8 @@ Vale quando o aluno se prepara para uma entrevista de emprego ("modo entrevista"
 - Não reescreva o roteiro dele por conta própria: proponha no chat; aplique só com o ok.
 
 ## O ciclo
+O `CALIBRAGEM.md` tem dois tipos de seção: **tópicos do CV** (sabatina, abaixo) e **planos de conceito em fases** (quando um tópico pede um conceito grande, como embeddings: fases numeradas, cada uma com teach-back, nota e uma linha na tabela). Um plano de conceito nasce do passo 3 e, fechado, volta ao tópico que o abriu.
+
 1. **Tópico pelo CV**, frase por frase, na ordem de risco do roteiro quando o aluno não pedir outra. Anuncie: "Tópico: <frase do CV>".
 2. **Pergunte como o entrevistador perguntaria**, uma por vez: o que é ou o que você fez → como funciona → por que assim e não de outro jeito → o que deu errado ou o que faria diferente → o número (quanto, desde quando, como mediu).
 3. **Faltou conceito:** pare a sabatina e ensine pelo `MODO-TUTOR.md` (plano em fases anunciadas, uma ideia por vez, sem código, teach-back e nota no fim de cada fase). Depois volte à pergunta do tópico.

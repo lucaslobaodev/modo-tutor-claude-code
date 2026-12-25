@@ -12,7 +12,6 @@ A versão anterior (arquivada em [arquivo/](arquivo/)) era um pipeline de 9 etap
 .claude/skills/tutora-de-estudos/
   SKILL.md                  o loop (abrir, roadmap, ciclo da unidade, regras, contexto, parada)
   references/construir-roadmap.md   F0–F4: material, sumários, mapa de assuntos, roadmap, ordem
-  references/modo-concurso.md       trilha de concurso: um assunto por vez, teoria, questões da banca
   references/modo-entrevista.md     preparação para entrevista: sabatina pelo CV e CALIBRAGEM.md
   template/                 modelo do repo privado de estado
     MODO-TUTOR.md           o modelo conceitual (fonte única do método)
