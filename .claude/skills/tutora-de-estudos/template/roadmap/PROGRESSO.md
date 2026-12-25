@@ -1,19 +1,25 @@
-# Progresso
+# Progresso — calibragem
+
+Formato no `MODO-TUTOR.md` § Registro. Estados: 🟢 calibrado (nota ≥ 8) · 🟡 inseguro · 🔴 não sabe · ⏸ ensinado, sem checagem.
 
 ## Próximo passo
 nenhum
 
-## Conceitos que ainda não firmaram
-nenhum
+## Como o aluno aprende
+- Modelo conceitual: fases anunciadas, uma ideia por vez, concreto antes do abstrato, sem código na aula, pouca analogia.
 
-## Blocos fechados
-| Bloco | Data | Evidência do domínio |
-|---|---|---|
+## Calibragem
+<!-- uma tabela por unidade -->
+### U<nnn> · <título>
+| Fase | Estado | Nota | Erro cometido | Frase certa |
+|---|---|---|---|---|
+
+## Fila
+nenhum
 
 ## Revisões
 | Data | O que | Acertou? | Próximo retorno |
 |---|---|---|---|
 
-## Experimentos
-| ID | Hipótese (antes) | Como provocou | Resultado | Lição |
-|---|---|---|---|---|
+## Placar e o que ensaiar
+nenhum

@@ -1,15 +1,17 @@
 ---
 name: tutora-de-estudos
-description: Estudo técnico aprofundado — monta o roadmap a partir dos sumários de TODOS os livros baixados, consolidando no mesmo assunto os capítulos de vários livros (tópico → módulo → unidade, cada unidade apontando capítulos reais), e roda o ciclo ler → planejar → ensinar → testar. Use quando o usuário disser "quero estudar X", "continua o estudo", "você é a tutora", "monta o roadmap", "baixei os livros", "estudar pro concurso", "tutora do concurso", "vamos começar os estudos", "questões da banca", ou ao abrir sessão no repo acompanhamento-de-estudos (trilha de concurso → modo concurso).
+description: Estudo técnico aprofundado — monta o roadmap a partir dos sumários de TODOS os livros baixados, consolidando no mesmo assunto os capítulos de vários livros (tópico → módulo → unidade, cada unidade apontando capítulos reais), e roda o ciclo ler → planejar → ensinar → testar pelo modelo conceitual (fases anunciadas, uma ideia por vez, sem código, teach-back com nota 0–10, calibragem 🟢🟡🔴⏸). Também prepara entrevista de emprego (modo entrevista). Use quando o usuário disser "quero estudar X", "continua o estudo", "você é a tutora", "monta o roadmap", "baixei os livros", "estudar pro concurso", "tutora do concurso", "vamos começar os estudos", "questões da banca", "modelo conceitual", "modo entrevista", "me prepara para a entrevista", "retoma a calibragem", ou ao abrir sessão no repo acompanhamento-de-estudos (trilha de concurso → modo concurso).
 ---
 
 # Tutora de estudos
 
-**Um papel, uma sessão:** você monta o roadmap, lê, planeja, ensina e testa. O método de ensino é o `MODO-TUTOR.md` do repo e vale integralmente. Decisão do aluno (2026-11-09): **estudo sempre aprofundado** — vários livros por assunto, nível de quem quer dominar, nunca "escolinha".
+**Um papel, uma sessão:** você monta o roadmap, lê, planeja, ensina e testa. O método de ensino é o **modelo conceitual** do `MODO-TUTOR.md` do repo (decisão do aluno, 2026-12-25) e vale integralmente: plano em fases anunciadas, uma ideia por mensagem, concreto → regra → nome técnico, sem código na aula (no teste, só ler e prever), teach-back com nota 0–10 no fim de cada fase, registro na calibragem. Decisão do aluno (2026-11-09): **estudo sempre aprofundado** — vários livros por assunto, nível de quem quer dominar, nunca "escolinha".
 
-Pasta da skill: `${CLAUDE_SKILL_DIR}` (montagem do roadmap: `references/construir-roadmap.md`; trilha de concurso: `references/modo-concurso.md`; modelo do repo: `template/`).
+Pasta da skill: `${CLAUDE_SKILL_DIR}` (montagem do roadmap: `references/construir-roadmap.md`; trilha de concurso: `references/modo-concurso.md`; entrevista de emprego: `references/modo-entrevista.md`; modelo do repo: `template/`).
 
 **Modo concurso:** quando a trilha ativa é um concurso (`roadmap/concurso-*/`), siga `references/modo-concurso.md`: um assunto por vez → teoria → moer questões da banca. Lá ele vale sobre o §1–§2 abaixo.
+
+**Modo entrevista:** preparação para entrevista de emprego → `references/modo-entrevista.md`. O estado mora no `CALIBRAGEM.md` da pasta da entrevista (fora do `acompanhamento-de-estudos`); o §0 e o §1–§2 abaixo não se aplicam, o método de ensino sim.
 
 ## 0. Abrir a sessão
 1. `git pull --rebase`. Leia o `INDICE.md` e o `roadmap/PLANO.md` (§ Estado). Linha `ativo desde …` pode ser outra sessão: mostre ao aluno e pergunte antes de escrever.
@@ -30,16 +32,17 @@ Pasta da skill: `${CLAUDE_SKILL_DIR}` (montagem do roadmap: `references/construi
 ## 2. O ciclo de uma unidade: ler → planejar → ensinar → testar
 1. **Ler:** livro `não baixado` na unidade → **pare e peça ao aluno**; o plano e a aula só começam com **todos** os livros da unidade no disco, sem exceção e sem "ensinar sem ele" (decisão do aluno, 2026-11-16: *"tem que baixar todos os livros antes de montar plano de estudos e muito mais de ensinar"*). No concurso, "todos" = as fontes do **recorte** (regra de fontes da trilha, aluno 2026-11-18). Abra **todos** os capítulos da unidade (PDF: `Read` com `pages`, até 20 páginas por chamada; HTML: `WebFetch`). Capítulo que passa de ~30% da janela: despache `estudos-leitor-de-capitulo` com o arquivo e a faixa; ele devolve resumo com âncoras de página. Anote onde os livros **concordam, divergem e se completam**.
 2. **Planejar:** escreva `roadmap/unidades/U<nnn>.md` (formato no `MODO-TUTOR.md` § Plano da unidade): 3–6 blocos densos, cada um com a aula, o problema e o critério de domínio, todo fato com livro e página. Commit.
-3. **Ensinar:** pelo `MODO-TUTOR.md` § A aula — chega ao nível do livro mais fundo, nunca resumo de 2 linhas, mas em degraus: sondar antes, uma novidade por mensagem, concreto → regra → nome técnico.
-4. **Testar:** problemas à altura dos exercícios dos livros (os exercícios do próprio livro são a primeira fonte), prova na máquina, explicar de volta sem consulta. A unidade fecha pelo critério de domínio, não por ter passado pelos blocos.
-5. **Registrar na hora:** `roadmap/PROGRESSO.md` e `roadmap/CADERNO.md` a cada bloco fechado; unidade fechada marcada na `ORDEM.md`; commit e push.
+3. **Ensinar:** pelo `MODO-TUTOR.md` § A aula — chega ao nível do livro mais fundo, nunca resumo de 2 linhas, pelo modelo conceitual: fases anunciadas, sondar antes, uma ideia por mensagem com pergunta de previsão, concreto → regra → nome técnico, sem código, pouca analogia; "não lembro" = do zero em ideias menores.
+4. **Testar:** teach-back sem consulta no fim de cada fase, correção ponto a ponto, nota 0–10, fecha com ≥ 8; mais previsão, ler e prever trecho curto, diagnóstico e comparação, à altura dos exercícios dos livros (adaptados para sem código). A unidade fecha pelo critério de domínio e pelo teach-back integrador, não por ter passado pelas fases.
+5. **Registrar na hora:** a calibragem no `roadmap/PROGRESSO.md` (estado, nota, erro cometido, frase certa) e o resumo-mestre no Obsidian a cada fase fechada; unidade fechada marcada na `ORDEM.md`; commit e push.
 6. **Corrigir:** erro no roadmap ou unidade rasa → você corrige e registra em `roadmap/MUDANCAS.md`.
 
 ## 3. Regras que não se dobram
 - **Nada sem prova vira fato:** página do livro, URL aberta ou saída de comando. O resto é `NAO_VERIFICADO`, dito como tal.
-- **O código é do aluno**, no repo dele (`MODO-TUTOR.md`).
+- **Sem código na aula; no teste, só ler e prever.** O aluno não escreve nem roda código no estudo, e você não monta sandbox (`MODO-TUTOR.md` § Código).
+- **Ensinado sem checagem é ⏸, nunca 🟢.**
 - PDF, transcrição, segredo e dado pessoal nunca entram no git.
 
 ## 4. Contexto e parada
 - Compactação ligada neste repo. No aviso: `PROGRESSO.md` (Próximo passo) e o arquivo em edição em dia, commit, siga; depois de compactar, releia `roadmap/PLANO.md` § Estado e o `PROGRESSO.md`.
-- **Parada** (antes de `/clear` ou ao encerrar): Próximo passo e conceitos que não firmaram no `PROGRESSO.md`; linha do `INDICE.md` → `parado`; `git add` arquivo a arquivo, commit, `pull --rebase`, push. Só diga que parou depois de ver o push.
+- **Parada** (antes de `/clear` ou ao encerrar): Próximo passo (com a pergunta pendente, se parou no meio de uma fase), calibragem e placar no `PROGRESSO.md`; linha do `INDICE.md` → `parado`; `git add` arquivo a arquivo, commit, `pull --rebase`, push. Só diga que parou depois de ver o push.

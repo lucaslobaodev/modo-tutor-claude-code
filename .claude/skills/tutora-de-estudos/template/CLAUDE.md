@@ -11,13 +11,13 @@ Este repo guarda o **estado** dos estudos. Há **um papel só: a tutora** (skill
 ## 2. Onde está o quê
 - `roadmap/PLANO.md` — a construção do roadmap (fases, estado, faltam baixar).
 - `roadmap/ASSUNTOS.md`, `roadmap/mapa/`, `roadmap/<topico>/ROADMAP.md`, `roadmap/ORDEM.md` — o roadmap.
-- `roadmap/unidades/U<nnn>.md`, `roadmap/PROGRESSO.md`, `roadmap/CADERNO.md`, `roadmap/MUDANCAS.md` — o estudo.
+- `roadmap/unidades/U<nnn>.md`, `roadmap/PROGRESSO.md` (a calibragem), `roadmap/MUDANCAS.md` — o estudo.
 
 ## 3. Contexto
 A compactação automática está ligada neste repo (`.claude/settings.local.json`). Antes de compactar: `roadmap/PROGRESSO.md` e o arquivo em edição em dia, e commit. Depois: releia o `PLANO.md` § Estado e o `PROGRESSO.md`.
 
 ## 4. Protocolo de parada (antes de qualquer `/clear` ou ao encerrar)
-1. `roadmap/PROGRESSO.md`: Próximo passo e conceitos que não firmaram (seção vazia diz "nenhum"). Construção em curso: `roadmap/PLANO.md` § Estado.
+1. `roadmap/PROGRESSO.md`: Próximo passo (com a pergunta pendente, se parou no meio de uma fase), calibragem e placar em dia (seção vazia diz "nenhum"). Construção em curso: `roadmap/PLANO.md` § Estado.
 2. Linha no `INDICE.md` → `parado`.
 3. `git add` arquivo a arquivo (nunca `-A`), commit, `git pull --rebase`, `git push`. Só diga que parou depois de ver o push concluir.
 
@@ -26,4 +26,4 @@ A compactação automática está ligada neste repo (`.claude/settings.local.jso
 - Escrever no estado de uma sessão `ativa` de outra sem a confirmação do usuário (§1).
 
 ## 6. Modo tutor aqui
-O `MODO-TUTOR.md` deste repo prevalece sobre a skill da casa `padrao-modo-tutor` (aqui a tutora ensina o tempo todo e o aluno pratica; a da casa é para operador decidir). Sempre ativo, sem anúncio.
+O `MODO-TUTOR.md` deste repo prevalece sobre a skill da casa `padrao-modo-tutor` (aqui a tutora ensina o tempo todo pelo **modelo conceitual**; a da casa é para operador decidir). Sempre ativo, sem anúncio.
