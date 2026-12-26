@@ -1,9 +1,9 @@
 # Construir o roadmap consolidado
 
-O estado desta construção mora em `roadmap/PLANO.md` § Estado — atualize-o ao fim de cada fase e antes de parar.
+O estado desta construção mora no `PROGRESSO.md` (raiz) § Construção do roadmap — atualize-o ao fim de cada fase e antes de parar.
 
 ## F0 · Material (do aluno)
-O aluno baixa os livros da lista (`auditoria-roadmaps/RE-DOWNLOAD.md` e `auditoria-roadmaps/unidades/livros-*.txt`) para `temas/<frente>/material/`. Edição diferente serve. Você confere o disco (`ls temas/*/material/`), marca o que chegou e mantém `roadmap/PLANO.md` § Faltam baixar. **Não espere a lista inteira**: livro da lista ainda não baixado entra no mapa e no roadmap pelo sumário que já existe, marcado `não baixado`; o tópico pode passar no portão assim, e o PDF só é pedido quando a unidade chegar à vez de ensinar (decisão do aluno, 2026-11-10). Mantenha `biblioteca/` (hardlinks de todo `temas/*/material/`, fora do git) em dia ao triar.
+O aluno baixa os livros da lista (`auditoria-roadmaps/RE-DOWNLOAD.md` e `auditoria-roadmaps/unidades/livros-*.txt`) para `temas/<frente>/material/`. Edição diferente serve. Você confere o disco (`ls temas/*/material/`), marca o que chegou e mantém o `PROGRESSO.md` § Faltam baixar. **Não espere a lista inteira**: livro da lista ainda não baixado entra no mapa e no roadmap pelo sumário que já existe, marcado `não baixado`; o tópico pode passar no portão assim, e o PDF só é pedido quando a unidade chegar à vez de ensinar (decisão do aluno, 2026-11-10). Mantenha `biblioteca/` (hardlinks de todo `temas/*/material/`, fora do git) em dia ao triar.
 
 ## F1 · Sumários
 - Cada livro no disco tem sumário em `auditoria-roadmaps/sumarios/<id>.md` (índice: `_RESUMO.tsv`). Livro novo sem sumário: extraia o sumário do PDF (páginas iniciais, `Read` com `pages`) e grave no mesmo formato. Registre o offset página impressa → página do PDF no topo.
@@ -60,7 +60,7 @@ Cada regra abaixo nasceu de um erro real achado pela revisora; não pule nenhuma
 22. **A varredura reexamina também o que já está coberto por tópico anterior**: seção do livro-base que é do assunto deste tópico e está noutro (MOS 8.1.2–8.1.4, 5.8 na Arquitetura; MOS 1.3.6 só dentro de 1.3) é movida — puxar não vale só para órfãos. Se a seção do mapa junta assuntos de unidades diferentes (MOS 2.4: corrida, semáforos, mensagens, barreiras, RCU), o mapa é dividido por subseção, com títulos e páginas tirados do PDF. *Reforço (Fase 5, Busca A1/A2):* capítulo de fronteira entre dois tópicos (AIPS 15, IIR 15) se divide por seção ANTES da varredura, e a varredura roda com `--todos` sobre as seções; excluir "já coberto por outro tópico" escondia as seções mistas.
 23. **Livro não baixado vai para a unidade pelo conteúdo do sumário, não pelo título** (LKD 12 "Memory Management" é alocação do kernel, não memória virtual).
 24. **Remissões internas são pré-requisitos**: ler as remissões ("from Section 11.4", "see 2.2.3") dos capítulos citados e declarar ou reordenar (servidores de eco do CS:APP 12 dependem do 11.4, de Redes).
-25. **Aprovação registrada**: cada "aprovado em" tem a linha correspondente em `roadmap/PROGRESSO.md` § Aprovações, com a resposta do aluno.
+25. **Aprovação registrada**: cada "aprovado em" tem a linha correspondente no `PROGRESSO.md` § Aprovações de roadmap, com a resposta do aluno.
 
 ### Regras que a revisão de C (2026-11-10) mostrou necessárias
 26. **Capítulo que cobre várias unidades é citado por seção** (na coluna Papel: "2.1–2.6 aqui; 2.7 → U2.2…"), e a seção que é o assunto de outra unidade é lida lá (K&R 2, 4, 5, 6; King 7; Modern C 5). Vale também para a fronteira entre tópicos: um capítulo de linguagem dentro de SO (Effective C 6) vai para o tópico da linguagem.

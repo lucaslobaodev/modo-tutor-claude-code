@@ -68,7 +68,7 @@ Mapa: <fluxo ou lista das fases, em uma linha>
 - Ponto que não firmou volta na abertura seguinte até firmar.
 
 ## Registro
-- **`roadmap/PROGRESSO.md` = a calibragem.** Seções, nesta ordem:
+- **`PROGRESSO.md` (raiz) = o arquivo único do acompanhamento**, com a calibragem do roadmap e a da entrevista. Seções do estudo, nesta ordem:
   - **Próximo passo:** onde retomar, inclusive a pergunta pendente quando a sessão parou no meio de uma fase.
   - **Como o aluno aprende:** o que funcionou, o que não funcionou e os erros recorrentes. Atualize quando aprender algo novo sobre isso.
   - **Calibragem:** uma tabela por unidade, uma linha por fase (ou ideia, quando ela pesa sozinha): `Fase | Estado | Nota | Erro cometido | Frase certa`. Estados: 🟢 calibrado (nota ≥ 8) · 🟡 inseguro · 🔴 não sabe · ⏸ ensinado, sem checagem. A linha guarda o **último** teach-back: 🔴 reensinado e checado com nota ≥ 8 vira 🟢, com o erro antigo mantido na coluna do erro. "Frase certa" é a versão correta e falável, em uma ou duas frases.

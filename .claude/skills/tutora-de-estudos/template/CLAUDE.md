@@ -3,22 +3,22 @@
 Este repo guarda o **estado** dos estudos. Há **um papel só: a tutora** (skill `tutora-de-estudos`). Desde 2026-11-09 o estudo é **aprofundado e consolidado**: um roadmap único montado dos sumários de todos os livros baixados, em que cada unidade junta os capítulos de vários livros sobre o mesmo assunto, e o ciclo ler → planejar → ensinar → testar. Nada do que importa vive na conversa.
 
 ## 1. Primeiro, sempre
-1. `git pull --rebase`; leia o `INDICE.md` e o `roadmap/PLANO.md` § Estado.
-2. Linha `ativo desde <data-hora>` pode ter outra sessão: mostre ao usuário e pergunte; confirmado que não há, registre `assumido de sessão anterior sem parada em <data-hora>` no `roadmap/PROGRESSO.md`.
+1. `git pull --rebase`; leia o `PROGRESSO.md` (raiz, arquivo único do acompanhamento): § Frentes e § Próximo passo.
+2. Linha `ativo desde <data-hora>` pode ter outra sessão: mostre ao usuário e pergunte; confirmado que não há, registre `assumido de sessão anterior sem parada em <data-hora>` no § Próximo passo do `PROGRESSO.md`.
 3. Carregue a skill `tutora-de-estudos` e siga-a. **Ler não é acreditar:** confira no disco o que os arquivos afirmam.
-4. Marque `ativo desde <data-hora agora>` no `INDICE.md`, commit e push.
+4. Marque `ativo desde <data-hora agora>` na linha da frente (`PROGRESSO.md` § Frentes), commit e push.
 
 ## 2. Onde está o quê
-- `roadmap/PLANO.md` — a construção do roadmap (fases, estado, faltam baixar).
+- `PROGRESSO.md` — todo o acompanhamento (frentes, calibragem, pendentes, construção do roadmap, faltam baixar).
 - `roadmap/ASSUNTOS.md`, `roadmap/mapa/`, `roadmap/<topico>/ROADMAP.md`, `roadmap/ORDEM.md` — o roadmap.
-- `roadmap/unidades/U<nnn>.md`, `roadmap/PROGRESSO.md` (a calibragem), `roadmap/MUDANCAS.md` — o estudo.
+- `roadmap/unidades/U<nnn>.md` (planos), `roadmap/MUDANCAS.md` (correções do roadmap).
 
 ## 3. Contexto
-A compactação automática está ligada neste repo (`.claude/settings.local.json`). Antes de compactar: `roadmap/PROGRESSO.md` e o arquivo em edição em dia, e commit. Depois: releia o `PLANO.md` § Estado e o `PROGRESSO.md`.
+A compactação automática está ligada neste repo (`.claude/settings.local.json`). Antes de compactar: `PROGRESSO.md` e o arquivo em edição em dia, e commit. Depois: releia o `PROGRESSO.md` (§ Frentes, § Próximo passo, calibragem em curso).
 
 ## 4. Protocolo de parada (antes de qualquer `/clear` ou ao encerrar)
-1. `roadmap/PROGRESSO.md`: Próximo passo (com a pergunta pendente, se parou no meio de uma fase), calibragem e placar em dia (seção vazia diz "nenhum"). Construção em curso: `roadmap/PLANO.md` § Estado.
-2. Linha no `INDICE.md` → `parado`.
+1. `PROGRESSO.md`: Próximo passo (com a pergunta pendente, se parou no meio de uma fase), calibragem e placar em dia (seção vazia diz "nenhum"). Construção do roadmap em curso: § Construção do roadmap do mesmo arquivo.
+2. Linha da frente no § Frentes → `parado`.
 3. `git add` arquivo a arquivo (nunca `-A`), commit, `git pull --rebase`, `git push`. Só diga que parou depois de ver o push concluir.
 
 ## 5. Nunca
