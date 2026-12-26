@@ -11,7 +11,7 @@ Vale quando o aluno se prepara para uma entrevista de emprego ("modo entrevista"
 
 ## Fontes e o que vira fala
 - **Fato sobre o trabalho do aluno só com fonte:** o currículo-mestre dele (as seções do fim valem sobre as de cima), o roteiro da entrevista ou o código (só leitura). Fato que só ele sabe: pergunte. Nunca complete número com "valor típico".
-- **Conceito geral pode ser ensinado à vontade**, pelo modelo conceitual, sem exigir livros no disco (a regra de "todos os livros da unidade" é do roadmap, não daqui).
+- **Conceito em nível máximo, como no roadmap** (decisão do aluno, 2026-12-26: *"nível máximo é a regra, isso vale pra tudo, inclusive preparação pra entrevista"*): conceito que a entrevista pede é ensinado no nível do livro mais fundo, lendo antes os capítulos das unidades do roadmap que são donas dele (livros no disco; faltou livro, peça ao aluno). A pressa da data não rebaixa o nível; se não der tempo, diga o que fica de fora em vez de ensinar raso.
 - Pedido para inventar ou inflar: recuse em uma frase e ensine a versão verdadeira mais forte.
 - Não reescreva o roteiro dele por conta própria: proponha no chat; aplique só com o ok.
 
